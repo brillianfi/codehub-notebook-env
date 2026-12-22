@@ -3,7 +3,7 @@ click==7.1.2
 defusedxml==0.5.0
 graphviz==0.16
 hide-code==0.6.0
-joblib==1.0.1
+joblib==1.2.0
 jupyter==1.0.0
 jupyter-client==6.1.5
 jupyter-console==6.4.0
